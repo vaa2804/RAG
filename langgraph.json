@@ -1,0 +1,9 @@
+{
+  "$schema": "https://langgra.ph/schema.json",
+  "python_version": "3.13",
+  "dependencies": ["langchain_openai", "./RAG"],
+  "graphs": {
+    "my_agent": "./RAG/RAG.py:agent"
+  },
+  "env":"./.env"
+}
